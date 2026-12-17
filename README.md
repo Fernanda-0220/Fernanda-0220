@@ -53,22 +53,6 @@ Sou estudante do Técnico em Desenvolvimento de Sistemas no Senac São Leopoldo.
 
 </div>
 
-## Gráfico de atividade
-
-![Atividade](https://github-readme-activity-graph.vercel.app/graph?username=Fernanda-0220&theme=tokyo-night)
-
-## Troféus
-
-![Troféus](https://github-profile-trophy.vercel.app/?username=Fernanda-0220&theme=darkhub&row=1&column=5&margin-w=8)
-
-## Animação de contribuições
-
-<!-- Só aparecerá após executar o workflow snake.yml e criar a branch output. -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Fernanda-0220/Fernanda-0220/output/github-snake-dark.svg" />
-  <img alt="Animação de contribuições" src="https://raw.githubusercontent.com/Fernanda-0220/Fernanda-0220/output/github-snake.svg" />
-</picture>
-
 ## Contato
 
 - LinkedIn: https://www.linkedin.com/in/fernanda-de-souza-martins-225a77435/
